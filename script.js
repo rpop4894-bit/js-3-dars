@@ -2,16 +2,16 @@
 
 // if (son > 0) {
 //     console.log("bu musbat son");
-    
+
 // }
 // else if (son < 0) {
 //     console.log("bu atrical son");
-    
+
 // }
 // else {
 
 //     console.log("bu nol");
-    
+
 // }
 
 
@@ -41,7 +41,7 @@
 // }
 // else {
 //     console.log("toq son");
-    
+
 // }
 
 ///////////////////////////////////////////////////////////////////////  fourth
@@ -56,7 +56,7 @@
 // }
 // else {
 //     console.log("Sonlar teng");
-    
+
 // }
 
 //////////////////////////////////////////////////////////////////////  fifth
@@ -85,7 +85,7 @@
 // }
 // else {
 //     console.log("Bugun ish kuni");
-    
+
 // }
 
 //////////////////////////////////////////////////////////////////seven
@@ -97,7 +97,7 @@
 // }
 // else {
 //     console.log("Son oraliqdan tashqarida");
-    
+
 // }
 
 //////////////////////////////////////////////////////////eight
@@ -117,11 +117,11 @@
 
 // if (ism) {
 //     console.log("Salom, " + ism +"!");
-    
+
 // }
 // else {
 //     console.log("Iltimos, ismingizni kiriting");
-    
+
 // }
 
 ///////////////////////////////////////////////////////////tenth
@@ -138,7 +138,7 @@
 
 // function sayHello(ism) {
 //     console.log("salom " + ism + "!");
-    
+
 // }
 // sayHello("Fayozbek")
 
@@ -158,7 +158,7 @@
 
 // function doubleNumber(n) {
 //     return n * 2;
-    
+
 // }
 // console.log(doubleNumber(10));
 
@@ -261,3 +261,132 @@
 // console.log(checkWeather(25));
 // console.log(checkWeather(10));
 
+////////////////////////////////////////////////////////////////////////////////////third-fourth HW (30 ex.)
+
+// function satrUzunligi(satr) {
+//     return satr.length;
+// }
+// console.log(satrUzunligi("Fayozbek"));
+
+///////////////////////////////////////////////////second
+
+// function satrUppercase(satr) {
+//     return satr.toUpperCase()
+// }
+// console.log(satrUppercase("Fayozbek"));
+
+///////////////////////////////////////////////////third
+
+// function satrLowercase(satr) {
+//     return satr.toLowerCase()
+// }
+// console.log(satrLowercase("FAYOZBEK"));
+
+//////////////////////////////////////////////////fourth
+
+// function Corection(soz) {
+//     let birinchiHarf = soz[0].toUpperCase();
+//     let qolganHarflar = soz.slice(1).toLowerCase();
+
+//     return birinchiHarf + qolganHarflar;
+// }
+// console.log(Corection("sALoM"));
+
+///////////////////////////////////////////////fifth
+
+// function teskariSatr(satr) {
+//     let harflar = [...satr];
+//     let teskari = harflar.reverse();
+//     let natija = teskari.join("");
+
+//     return natija;
+// }
+
+// console.log(teskariSatr("javascript"));
+
+//////////////////////////////////////////////////////////sixth
+
+// function palindrommi(satr) {
+//     let kichikSatr = satr.toLowerCase();              
+//     let teskari = [...kichikSatr].reverse().join(""); 
+
+//     return kichikSatr === teskari;                   
+// }
+
+// console.log(palindrommi("Fayozbek")); 
+
+////////////////////////////////////////////////////////seventh
+
+// function unlilarniSanash(satr) {
+//     let kichik = satr.toLowerCase().replaceAll("o'", "ö");
+//     let unlilar = "aeiouö";
+//     let sanoq = 0;
+
+//     for (let harf of kichik) {
+//         if (unlilar.includes(harf)) {
+//             sanoq++;
+//         }
+//     }
+//     return sanoq;
+// }
+
+// console.log(unlilarniSanash("O'zbekiston"));
+
+
+////////////////////////////////////////////eight
+
+// function belgiSoni(satr, belgi) {
+//     let kichikSatr = satr.toLowerCase();
+//     let kichikBelgi = belgi.toLowerCase();
+//     let sanoq = 0;
+
+//     for (let harf of kichikSatr) {
+//         if (harf === kichikBelgi) {
+//             sanoq++;
+//         }
+//     }
+//     return sanoq;
+// }
+
+// console.log(belgiSoni("JavaScript", "a"));
+
+////////////////////////////////////////////////////nineght
+
+// function sliced() {
+
+// }
+
+
+/////////////////////////////////////////////////tenth
+
+// function str(sentence) {
+//     return sentence.split(" ").length
+// }
+// console.log(str("bugun sovuq kun boldi"));
+
+////////////////////////////////////////////////////eleventh
+// let maxLength = 6;
+// function str(sentence) {
+// if (sentence.length <= maxLength) {
+//     return sentence
+
+// }
+//     return sentence.slice(0, maxLength + 1) + "..."
+// }
+// console.log(str("Good Morning"));
+
+///////////////////////////////////////////////twelve
+
+// function str(sentence) {
+//     let gap = sentence.split(" ");
+//     console.log(gap);
+    
+
+//     for(let el of gap){
+//        return el === "javascript" ? el.replace("javascript", "js"): el
+//     }
+// }
+
+// console.log(str("javascript bu kod"));
+
+////////////////////////////////////////
