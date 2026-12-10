@@ -16,7 +16,7 @@
 
 
 
-////////////////////////////////////////////////////////////////////////////////// second 
+////////////////////////////////////////////////////////////////////////////////// second
 
 
 // let yosh = 18;
@@ -209,7 +209,7 @@
 // function squarePerimeter(side) {
 //   return side * 4;
 // }
-// console.log(squarePerimeter(5));  
+// console.log(squarePerimeter(5));
 // console.log(squarePerimeter(10));
 
 //////////////////////////////////////////////////tenth
@@ -307,13 +307,13 @@
 //////////////////////////////////////////////////////////sixth
 
 // function palindrommi(satr) {
-//     let kichikSatr = satr.toLowerCase();              
-//     let teskari = [...kichikSatr].reverse().join(""); 
+//     let kichikSatr = satr.toLowerCase();
+//     let teskari = [...kichikSatr].reverse().join("");
 
-//     return kichikSatr === teskari;                   
+//     return kichikSatr === teskari;
 // }
 
-// console.log(palindrommi("Fayozbek")); 
+// console.log(palindrommi("Fayozbek"));
 
 ////////////////////////////////////////////////////////seventh
 
@@ -352,9 +352,11 @@
 
 ////////////////////////////////////////////////////nineght
 
-// function sliced() {
-
+// function sliced(smth) {
+//     return smth.trim().split(" ").join(" ")
 // }
+// console.log(sliced("                              salom java script                         "));
+
 
 
 /////////////////////////////////////////////////tenth
@@ -380,7 +382,7 @@
 // function str(sentence) {
 //     let gap = sentence.split(" ");
 //     console.log(gap);
-    
+
 
 //     for(let el of gap){
 //        return el === "javascript" ? el.replace("javascript", "js"): el
@@ -389,4 +391,230 @@
 
 // console.log(str("javascript bu kod"));
 
-////////////////////////////////////////
+///////////////////////////////////////////// thirteen
+
+// function Check(text) {
+//     return text.startsWith("hello") && text.endsWith("bye")
+
+// }
+// console.log(Check("hello and bye"));
+
+////////////////////////////////////////////////fourteen
+
+// function str(gap) {
+//     let sozlar = gap.split(" ")
+//     let uzunni = ""
+//     for (let soz of sozlar) {
+//         if (soz.length > uzunni.length) {
+//             uzunni = soz;
+//         }
+//     }
+//     return uzunni
+// }
+// console.log(str("men JS o'rganvomman"));
+
+/////////////////////////////////////////////////fifteen
+
+// function onlyNumber(num) {
+//     let answer = ""
+//     for (let sign of num) {
+//         if (sign >= 0 && sign <= 9) {
+//             answer = answer + sign
+//         }
+//     }
+//     return answer
+// }
+// console.log(onlyNumber("1a2b3c4d"));
+
+
+
+
+
+
+
+
+
+
+
+
+////////////////////////////////////////////////////////////////////////////////////another HW ARRAY
+
+// let array = [10, 30, 5]
+// function yigindi(arr) {
+//     let summa = 0
+//     for (let yig of arr) {
+//         summa = yig + summa
+//     }
+//     return summa
+// }
+// console.log(yigindi(array));
+
+///////////////////////////////////////////////////////////second
+
+// let array = [40, 100 , 50]
+// function engKotta(arr) {
+//  let son = arr[0]
+//  for (let yig of arr) {
+//     if (yig > son) {
+//         son = yig
+//     }
+//  }
+//      return son
+// }
+// console.log(engKotta(array));
+
+///////////////////////////////////////////////////////third
+
+// let array = [40, 100 , 50]
+// function engKotta(arr) {
+//  let son = arr[0]
+//  for (let yig of arr) {
+//     if (yig < son) {
+//         son = yig
+//     }
+//  }
+//      return son
+// }
+// console.log(engKotta(array));
+
+//////////////////////////////////////////////////fourth
+
+// let array = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+// function juftSon(arr) {
+//     let juft = []
+//     for (let son of arr) {
+//         if (son % 2 === 0) {
+//             juft.push(son)
+//         }
+//     }
+//     return juft
+// }
+// console.log(juftSon(array));
+
+///////////////////////////////////////////////////fifth
+
+// let array = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+// function times(arr) {
+//     let newey = []
+//     for (let son of arr) {
+//         newey.push(son * 2)
+//     }
+//     return newey
+// }
+// console.log(times(array));
+
+////////////////////////////////////////////////////sixth
+
+// let array = [1, 2, 2, 3, 4, 4, 5]
+// function duplicate(arr) {
+//     let dup = []
+//     for (let son of arr) {
+//         if (dup.includes(son) === false) {
+//             dup.push(son)
+//         }
+//     }
+//     return dup
+// }
+// console.log(duplicate(array));
+
+///////////////////////////////////////////////////////seventh
+
+// let array = ["hello", "bye", "wsp", "sup"]
+// function check(arr) {
+//     return arr.includes("hello")
+// }
+// console.log(check(array));
+
+///////////////////////////////////////////////////eight
+
+// let array = [1, 2, 3, 4, 5]
+// function reverse(arr) {
+//     return arr.reverse()
+// }
+// console.log(reverse(array));
+
+////////////////////////////////////////////////nineght
+
+// let array = [1, 2, 3, 4, 5]
+// function musbat(arr) {
+//     let count = 0
+//     for(let son of arr) {
+//       if (son > 0) {
+//         count = count + 1
+
+//       }
+//     }
+//     return count
+// }
+// console.log(musbat(array));
+
+///////////////////////////////////////////////tenth
+
+
+
+//////////////////////////////////////eleventh
+
+// let arr1 = [1, 2, 3]
+// let arr2 = [4, 5, 6]
+// let array = arr1.concat(arr2)
+// console.log(array);
+
+////////////////////////////////////twelve
+
+// let array = [NaN, "", 0, false, true, "hello"]
+// function falsy(arr) {
+//     let truthy = []
+//     for (let el of arr) {
+//         if (el) {
+//             truthy.push(el)
+//         }
+//     }
+//     return truthy
+// }
+// console.log(falsy(array));
+
+//////////////////////////////////////thirteen
+// let array = [0, 50, 20, 80, 30]
+// function ikkinchiEngKatta(arr) {
+//     let birinchi = arr[0];
+//     for (let son of arr) {
+//         if (son > birinchi) {
+//             birinchi = son;
+//         }
+//     }
+//     let boshqaSonlar = [];
+//     for (let son of arr) {
+//         if (son !== birinchi) {
+//             boshqaSonlar.push(son);
+//         }
+//     }
+//     let ikkinchi = boshqaSonlar[0];
+//     for (let son of boshqaSonlar) {
+//         if (son > ikkinchi) {
+//             ikkinchi = son;
+//         }
+//     }
+//     return ikkinchi;
+// }
+// console.log(ikkinchiEngKatta(array));
+
+///////////////////////////////////////fouteen
+// let array = [1, 2, 3, 4, 5]
+// function bolaklash(arr, size) {
+//     let natija = [];
+//     for (let i = 0; i < arr.length; i = i + size) {
+//         let bolak = arr.slice(i, i + size);
+//         natija.push(bolak);
+//     }
+//     return natija;
+// }
+// console.log(bolaklash(array, 2));
+
+////////////////////////////////////////fifteen
+let array = [1, [2, [3, 4]], 5]
+function tekislash(arr) {
+    return arr.flat(Infinity);
+}
+
+console.log(tekislash(array));
